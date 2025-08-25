@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>فلسطين</title>
+    <link rel="icon" type="image/x-icon" href="img/palestine.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="bg-gray-50 text-gray-900">
+    <!-- Header -->
+    <header
+      id="mainHeader"
+      class="fixed top-0 left-0 w-full bg-black text-white z-50 transition-all"
+    >
+      <div
+        class="max-w-6xl mx-auto flex items-center justify-between px-5 py-4"
+      >
+        <h1 class="text-2xl font-extrabold text-green-500">فلسطين</h1>
+        <nav class="hidden md:flex gap-8">
+          <a href="#history" class="hover:text-green-400">التاريخ</a>
+          <a href="#cities" class="hover:text-green-400">المدن</a>
+          <a href="#articles" class="hover:text-green-400">المقالات</a>
+        </nav>
+        <button id="menu-btn" class="md:hidden" aria-label="menu">
+          <svg
+            width="28"
+            height="28"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+      </div>
+      <nav
+        id="mobile-menu"
+        class="hidden md:hidden flex flex-col gap-3 px-5 pb-4 bg-black/95"
+      >
+        <a href="#history" class="py-2 border-b border-white/10">التاريخ</a>
+        <a href="#cities" class="py-2 border-b border-white/10">المدن</a>
+        <a href="#articles" class="py-2">المقالات</a>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section
+      class="relative bg-cover bg-center h-screen"
+      style="background-image: url('img/israel-3387065.jpg')"
+    >
+      <div class="absolute inset-0 bg-black/50"></div>
+      <div
+        class="absolute inset-0 flex items-center justify-center text-center text-white px-4"
+      >
+        <div>
+          <h2 class="text-4xl md:text-6xl font-extrabold mb-4">
+            تاريخ فلسطين.. لا يُمحى
+          </h2>
+          <p class="text-lg md:text-xl opacity-90">
+            رحلة عبر العصور والمدن والذاكرة الحيّة
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- imeline-->
+    <section id="history" class="max-w-6xl mx-auto px-4 md:px-6 py-14">
+      <h3 class="text-3xl font-extrabold text-emerald-900 mb-10">التاريخ</h3>
+
+      <div class="relative">
+        <!-- الخط العمودي -->
+        <div
+          class="hidden md:block absolute top-0 bottom-0 right-1/2 translate-x-1/2 w-[3px] bg-emerald-800/60 rounded"
+        ></div>
+
+        <div class="space-y-14">
+          <!-- عنصر -->
+          <div class="grid md:grid-cols-2 items-center gap-6 fade-in">
+            <!-- يسار -->
+            <div class="md:order-1">
+              <div class="bg-white shadow rounded-2xl p-4 inline-block">
+                <h4 class="text-xl font-bold">العصور القديمة</h4>
+                <p class="text-gray-500 text-sm">البداية قبل 3000 عام</p>
+              </div>
+            </div>
+            <!-- يمين  -->
+            <div class="md:order-2 relative">
+              <img
+                src="img/mosque-8328078.jpg"
+                class="rounded-2xl shadow w-full h-56 object-cover"
+                alt=""
+              />
+              <!-- نقطة على الخط -->
+              <span
+                class="hidden md:block absolute -right-[13px] top-1/2 -translate-y-1/2 w-6 h-6 bg-white border-4 border-emerald-800 rounded-full"
+              ></span>
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-2 items-center gap-6 fade-in">
+            <!-- يمين  -->
+            <div class="md:order-2 text-right md:text-right">
+              <div class="bg-white shadow rounded-2xl p-4 inline-block">
+                <h4 class="text-xl font-bold">الاحتلال البريطاني</h4>
+                <p class="text-gray-500 text-sm">1917</p>
+              </div>
+            </div>
+            <!-- يسار  -->
+            <div class="md:order-1 relative">
+              <img
+                src="img/israel-3387065.jpg"
+                class="rounded-2xl shadow w-full h-56 object-cover"
+                alt=""
+              />
+              <span
+                class="hidden md:block absolute -left-[13px] top-1/2 -translate-y-1/2 w-6 h-6 bg-white border-4 border-emerald-800 rounded-full"
+              ></span>
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-2 items-center gap-6 fade-in">
+            <div class="md:order-1">
+              <div class="bg-white shadow rounded-2xl p-4 inline-block">
+                <h4 class="text-xl font-bold">الانتفاضة</h4>
+                <p class="text-gray-500 text-sm">1997</p>
+              </div>
+            </div>
+            <div class="md:order-2 relative">
+              <img
+                src="img/mosque-8328078.jpg"
+                class="rounded-2xl shadow w-full h-56 object-cover"
+                alt=""
+              />
+              <span
+                class="hidden md:block absolute -right-[13px] top-1/2 -translate-y-1/2 w-6 h-6 bg-white border-4 border-emerald-800 rounded-full"
+              ></span>
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-2 items-center gap-6 fade-in">
+            <div class="md:order-2">
+              <div class="bg-white shadow rounded-2xl p-4 inline-block">
+                <h4 class="text-xl font-bold">فلسطين اليوم</h4>
+                <p class="text-gray-500 text-sm">2025</p>
+              </div>
+            </div>
+            <div class="md:order-1 relative">
+              <img
+                src="img/israel-3387065.jpg"
+                class="rounded-2xl shadow w-full h-56 object-cover"
+                alt=""
+              />
+              <span
+                class="hidden md:block absolute -left-[13px] top-1/2 -translate-y-1/2 w-6 h-6 bg-white border-4 border-emerald-800 rounded-full"
+              ></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- المدن -->
+    <section id="cities" class="max-w-6xl mx-auto px-4 md:px-6 py-8">
+      <h3 class="text-3xl font-extrabold text-emerald-900 mb-8">المدن</h3>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <!-- كرت -->
+        <article
+          class="bg-white rounded-2xl shadow border overflow-hidden fade-in"
+        >
+          <img
+            src="img/jerusalem.jpg"
+            class="w-full h-36 object-cover"
+            alt=""
+          />
+          <div class="p-4">
+            <h4 class="font-bold">القدس</h4>
+            <p class="text-gray-500 text-sm mt-1">قِبلة قلوب الملايين</p>
+          </div>
+        </article>
+
+        <article
+          class="bg-white rounded-2xl shadow border overflow-hidden fade-in"
+        >
+          <img src="img/gaza.jpg" class="w-full h-36 object-cover" alt="" />
+          <div class="p-4">
+            <h4 class="font-bold">غزة</h4>
+            <p class="text-gray-500 text-sm mt-1">عِزٌّ لا يلين</p>
+          </div>
+        </article>
+
+        <article
+          class="bg-white rounded-2xl shadow border overflow-hidden fade-in"
+        >
+          <img src="img/yaffa.jpg" class="w-full h-36 object-cover" alt="" />
+          <div class="p-4">
+            <h4 class="font-bold">يافا</h4>
+            <p class="text-gray-500 text-sm mt-1">عروس البحر</p>
+          </div>
+        </article>
+
+        <article
+          class="bg-white rounded-2xl shadow border overflow-hidden fade-in"
+        >
+          <img src="img/nablus.jpg" class="w-full h-36 object-cover" alt="" />
+          <div class="p-4">
+            <h4 class="font-bold">نابلس</h4>
+            <p class="text-gray-500 text-sm mt-1">جبال وعبق تاريخ</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- المقالات -->
+    <section id="articles" class="max-w-6xl mx-auto px-4 md:px-6 py-10">
+      <h3 class="text-3xl font-extrabold text-emerald-900 mb-8">المقالات</h3>
+      <div class="grid gap-6 md:grid-cols-3">
+        <article
+          class="bg-white rounded-2xl shadow border overflow-hidden fade-in"
+        >
+          <img
+            src="img/israel-3387065.jpg"
+            class="w-full h-40 object-cover"
+            alt=""
+          />
+          <div class="p-4">
+            <h4 class="font-bold mb-1">آثار الحروب في فلسطين</h4>
+            <p class="text-gray-500 text-sm">20 مارس 2024</p>
+          </div>
+        </article>
+
+        <article
+          class="bg-white rounded-2xl shadow border overflow-hidden fade-in"
+        >
+          <img
+            src="img/israel-3387065.jpg"
+            class="w-full h-40 object-cover"
+            alt=""
+          />
+          <div class="p-4">
+            <h4 class="font-bold mb-1">المصناعات</h4>
+            <p class="text-gray-500 text-sm">دراسة موجزة</p>
+          </div>
+        </article>
+
+        <article
+          class="bg-white rounded-2xl shadow border overflow-hidden fade-in"
+        >
+          <img
+            src="img/israel-3387065.jpg"
+            class="w-full h-40 object-cover"
+            alt=""
+          />
+          <div class="p-4">
+            <h4 class="font-bold mb-1">الثقافر</h4>
+            <p class="text-gray-500 text-sm">مقال بالصور</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white text-center py-8 mt-10">
+      © 2025 جميع الحقوق محفوظة اسلام
+    </footer>
+
+    <!-- JS -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
